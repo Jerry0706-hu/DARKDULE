@@ -1,2 +1,2 @@
 # DARKDULE
-A GAME
+A game about live or death
